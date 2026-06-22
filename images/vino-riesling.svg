@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#f5f1ea"/>
+<path d="M0 620 C230 480 350 540 520 430 C700 310 860 380 1200 210 L1200 800 L0 800 Z" fill="#d8d0c2"/>
+<path d="M0 690 C220 570 390 620 570 500 C770 370 950 460 1200 320 L1200 800 L0 800 Z" fill="#b8aa94"/>
+<text x="80" y="135" font-family="Arial, Helvetica, sans-serif" font-size="58" fill="#171717">Riesling</text>
+<text x="82" y="188" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#4a4a4a">mineralità · altitudine · freschezza</text>
+</svg>
